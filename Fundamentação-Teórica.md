@@ -13,7 +13,6 @@ Daremos foco na Medição dos projetos em sua segunda entrega onde é utilizada 
 ## 1.2 Objetivo
 O objetivo do nosso projeto é avaliar documentação de outros projetos referentes às disciplinas de GPP e MDS, onde teremos medidas do que se pode melhorar tanto no contexto da matéria quanto em um projeto singular, desta forma trazer uma análise de seus dados englobando projetos desde segundo de 2016 até o atual ano.
 
-
 # 2. Justificativa da Abordagem
 As disciplinas de GPP e MDS, embora possuam forte enfoque na documentação ao fim das sprints e métricas coletadas, muitas vezes as equipes não possuem experiência ou dão o enfoque necessário a estes dados. Logo, há uma necessidade de medir e analisar os dados de projetos concluídos nos semestres anteriores com maior detalhamento para estabelecer parâmetros, medidos semestre a semestre, que auxiliarão em tomadas de decisões gerenciais para os alunos que estão realizando a matéria. 
 As métricas, quando eficientemente coletadas e analisadas, trazem um retorno aos gerentes (alunos de GPP), seja quantitativa ou qualitativamente, sobre possíveis pontos de melhoria e aumentam o valor de negócio do resultado final, além de elevar o nível de aprendizado dos membros da equipe ao decorrer do projeto.
@@ -21,9 +20,7 @@ As métricas, quando eficientemente coletadas e analisadas, trazem um retorno ao
 A atividade de medir é essencial em todas as áreas de conhecimento e cotidiano da vida humana. E isso não seria diferente na Engenharia de Software, uma vez que tal prática é importante para entender e controlar processos, produtos e projetos. As medições fornecem informações sobre objetos (processos, produtos e projetos) e eventos (fases definidas de um projeto), tornando-os compreensíveis e controláveis (Fenton e Pfleeger, 1997). 
 	Uma vez que é conhecido um problema, estabelecer medições de forma adequada, analisando corretamente e tomando decisões gerenciais corretas, através de um plano de medição bem planejado e definido, acaba por produzir uma melhoria na qualidade do produto e não uma carga maior de custos extras.   	 	
 lorac e Calerton (1999) identificaram três objetivos para a medição de processos de software:
-Coletar dados para medir o desempenho do 	processo.	
-Analisar o desempenho do processo.	
-Armazenar e utilizar os dados para 	interpretar os resultados de observações e análises, predizer 	custos e desempenho futuros, fornecer baselines e benchmarks, 	identificar tendências e avaliar a estabilidade e capacidade do 	processo.
+
 
 # 4. Plano do Projeto
 ## 4.1 Metodologia
