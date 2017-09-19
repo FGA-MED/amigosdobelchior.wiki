@@ -44,11 +44,13 @@ A metodologia adotada para realização da análise consistente dos dados foi a 
 # 5. Produtos
 O propósito da geração do produto da pesquisa é por meio da aplicação do método de medição GQM (Goal Question Metric), avaliando sua atuação e os resultados de suas medidas tendo em base as características dos projetos. Para, finalmente, gerar um relatório de todos projetos consolidados, apresentando resultados das questões estabelecidas.
 
-	O GQM possui três níveis: 
+O GQM possui três níveis: 
 * **Conceitual (Goal)**
 O objetivo é definido por um objeto, com respeito a vários modelos de qualidade, de vários pontos de vista e relativos a um ambiente em particular.
+
 * **Operacional (Question)**
 Uma série de questões são utilizadas para definir os modelos do objeto de estudo e foca em caracterizar a avaliação ou realização do objetivo especificado.
+
 * **Quantitativo (Metric)**
 Uma série de métricas, baseada nos modelos, é associada com cada questão a fim de respondê-las de uma maneira quantitativa. 
 
