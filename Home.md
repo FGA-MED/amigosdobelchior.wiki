@@ -1,4 +1,4 @@
-# Amigos do Belchior
+# Grupo Amigos do Belchior
 
 ***
 
