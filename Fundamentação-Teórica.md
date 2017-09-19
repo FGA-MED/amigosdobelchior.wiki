@@ -43,9 +43,9 @@ prática a medição para entender melhor alguns aspectos da organização com r
 objetivos de medição definidos. Com os dados da medição em mãos consolidarmos o que foi coletado em um relatório de resultados da pesquisa.
 
 ## 5.2 Lista de Software
-	Durante o desenvolvimento deste projeto, para comunicação, foram utilizados WhatsApp e Google Hangouts. 
-	Para o ambiente de desenvolvimento e controle do material foi utilizado principalmente Google Drive e GitHub sendo este, utilizado também para controle de entregas na matéria Medição e Análise. 
-	Para a coleta de métricas internas do produto, adotou-se as ferramentas Code Climate e Sonar.
+Durante o desenvolvimento deste projeto, para comunicação, foram utilizados WhatsApp e Google Hangouts. 
+Para o ambiente de desenvolvimento e controle do material foi utilizado principalmente Google Drive e GitHub sendo este, utilizado também para controle de entregas na matéria Medição e Análise. 
+Para a coleta de métricas internas do produto, adotou-se as ferramentas Code Climate e Sonar.
 
 # 6. Resultados esperados
 Espera-se, ao fim do projeto, a completude das atividades propostas e o estabelecimento de parâmetros para o auxílio dos alunos de GPP/MDS dos próximos semestres, gerando material de apoio para decisões gerenciais ao longo do projeto, além de planejamento de controle de riscos e padrão de qualidade a ser seguido durante a fase de iniciação.
