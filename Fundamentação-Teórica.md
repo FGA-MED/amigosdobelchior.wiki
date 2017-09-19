@@ -2,7 +2,7 @@
 
 # Sumário
 
-[Fundamentação teorica](https://github.com/FGA-MED/amigosdobelchior/wiki/Fundamenta%C3%A7%C3%A3o-Te%C3%B3rica#3-Fundamentação-Teórica)
+3. [Fundamentação Teórica](https://github.com/FGA-MED/amigosdobelchior/wiki/Fundamenta%C3%A7%C3%A3o-Te%C3%B3rica#3-fundamenta%C3%A7%C3%A3o-te%C3%B3rica)
 
 # 1. Introdução 
 
