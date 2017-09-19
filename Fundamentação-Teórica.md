@@ -55,7 +55,7 @@ Uma série de questões são utilizadas para definir os modelos do objeto de est
 Uma série de métricas, baseada nos modelos, é associada com cada questão a fim de respondê-las de uma maneira quantitativa. 
 
 Para a organização do plano de projeto, foi adotado o fluxograma abaixo: 
-
+![fluxograma](https://postimg.org/image/obxlpqrsl/69ae2737/)
 
 
 
