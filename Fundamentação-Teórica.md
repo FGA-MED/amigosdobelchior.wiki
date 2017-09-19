@@ -21,9 +21,9 @@ As métricas, quando eficientemente coletadas e analisadas, trazem um retorno ao
 A atividade de medir é essencial em todas as áreas de conhecimento e cotidiano da vida humana. E isso não seria diferente na Engenharia de Software, uma vez que tal prática é importante para entender e controlar processos, produtos e projetos. As medições fornecem informações sobre objetos (processos, produtos e projetos) e eventos (fases definidas de um projeto), tornando-os compreensíveis e controláveis (Fenton e Pfleeger, 1997). 
 	Uma vez que é conhecido um problema, estabelecer medições de forma adequada, analisando corretamente e tomando decisões gerenciais corretas, através de um plano de medição bem planejado e definido, acaba por produzir uma melhoria na qualidade do produto e não uma carga maior de custos extras.   	 	
 lorac e Calerton (1999) identificaram três objetivos para a medição de processos de software:
-#### 1. Coletar dados para medir o desempenho do processo.
-#### 2. Analisar o desempenho do processo.
-#### 3. Armazenar e utilizar os dados para interpretar os resultados de observações e análises, predizer custos e desempenho futuros, fornecer baselines e benchmarks, dentificar tendências e avaliar a estabilidade e capacidade do 	processo.
+1. Coletar dados para medir o desempenho do processo.
+2. Analisar o desempenho do processo.
+3. Armazenar e utilizar os dados para interpretar os resultados de observações e análises, predizer custos e desempenho futuros, fornecer baselines e benchmarks, dentificar tendências e avaliar a estabilidade e capacidade do 	processo.
 
 
 
