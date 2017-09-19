@@ -2,7 +2,7 @@
 
 # Sumário
 
-- [1. Introdução](#1-Introdu--o)
+- [1. Introdução](#1-introdu--o)
   * [1.1 Objetivos Estratégicos](#11-objetivos-estrat-gicos)
   * [1.2 Objetivos de Medição](#12-objetivos-de-medi--o)
     + [1.2.1 Analisar a produtividade das equipes](#121-analisar-a-produtividade-das-equipes)
