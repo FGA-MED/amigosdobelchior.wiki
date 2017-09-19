@@ -4,7 +4,7 @@
 
 
 # 1. Introdução 
-	## 1.1 Contexto
+## 1.1 Contexto
 As disciplinas Gestão de Portfólio de Projeto de Software (GPP) e Métodos e Desenvolvimento de Software (MDS) têm como foco desenvolver software utilizando de forma correta a metodologia necessária, separadas em duas etapas de avaliação, entrega um e entrega dois. Ambos alunos de cada matéria trabalham em seus documentos e avaliam um contexto de inserção do projeto porém com funções diferentes em sua produção. 
 Atualmente a disciplina de MDS é grade do quarto semestre e GPP do sexto e ambas procuram avaliar a utilização da Metodologia RUP (Rational Unified Process) e Ágil mesclando Scrum e XP. Os projetos desenvolvidos têm em média oito integrantes sendo quatro em cada, deste modo é ideal para Metodologia Ágil. 
 Daremos foco na Medição dos projetos em sua segunda entrega onde é utilizada metodologia Ágil, desta forma suas métricas e análise de seus dados serão mais completos devido a produtividade dos alunos nesta fase.
