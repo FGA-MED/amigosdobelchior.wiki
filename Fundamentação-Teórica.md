@@ -30,10 +30,8 @@ lorac e Calerton (1999) identificaram três objetivos para a medição de proces
 # 4. Plano do Projeto
 ## 4.1 Metodologia
 A metodologia adotada para realização da análise consistente dos dados foi a metodologia GQM (Goal Questions Metric) que se baseia no ideal de que, para que uma organização possa avaliar de forma específica e efetiva, deve primeiro especificar as metas para si e para os seus projetos, traçando  dessa forma, metas para os dados que se destinam a definir objetivos operacionais e, finalmente, elaborar uma estrutura para a interpretação dos dados em relação aos objetivos antes declarados (Basili e Rombach, 1994).
-	
-## 4.2 Papéis
+	A utilização desse método ocorreu para que se pudesse fazer uso das principais etapas desta metodologia, essas fases são: planejamento, definição, coleta de dados e interpretação.  A fase de planejamento tem como objetivo principal a coleta de todas as informações necessárias para uma introdução bem-sucedida; A fase de definição diz respeito a todas as atividades que devem ser descritas de forma formal para o programa de medição; A fase de coleta de dados foca na coleta das informações que são pertinentes para a elaboração consistente do projeto, em que são reunidas, armazenadas e processadas todos os dados de medição; e por último a fase de interpretação, essa fase é essencial visto que é nela onde todos os dados coletados serão analisados e interpretados, e serão retiradas as conclusões  sobre a medição.
 
-## 4.3 Cronograma
 # 5. Produtos
 O propósito da geração do produto da pesquisa é por meio da aplicação do método de medição GQM (Goal Question Metric), avaliando sua atuação e os resultados de suas medidas tendo em base as características dos projetos. Para enfim gerar um relatório final de todos projetos consolidados dos resultados das aplicações e das métricas de suas organizações. 
 
@@ -48,3 +46,15 @@ objetivos de medição definidos. Com os dados da medição em mãos consolidarm
 # 6. Resultados esperados
 Espera-se 
 # 7. Referências bibliográficas
+> ROCHA, A.R., SOUZA, G., BARCELLOS, M, 2012, Medição de Software & Controle Estatístico de Processos. PBQP Software.
+
+> FENTON, N.E e PFLEEGER, S.L., 1997, Software Metrics: a Rigorous and Practical Approach, PWS Publishing Company, 2nd Edition.
+
+> FLORAC, W.A., CARLETON, A.D., 1999, Measuring the Software Process, Addison-Wesley.
+
+> BASS, L., BELADY, L., BROWN, A., FREEMAN, P., ISENSEE, S., KAZMAN, R., KRANSNER, H., MUSA, J., PFEEGER, S., VREDENBURG, K., WASSERMAN, T., 1999, Constructing Superior Software, Software Quality Institute Series, Macmillan Technical Publishing.
+
+> MOURA,L.E.L., MOURA,U.R.C., CUNHA,I.R.S., CAIXETA,I.V., 2005, A mensuração da Motivação dos Funcionários: Um Estudo de Caso.
+
+> BASILI, VICTOR R. , ROMBACH, H. DIETER, 1994, GOAL QUESTION METRIC PARADIGM; Enciclopédia of Software Engineering - 2 Volume Set.
+
