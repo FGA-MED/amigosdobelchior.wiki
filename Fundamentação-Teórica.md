@@ -41,10 +41,14 @@ O propósito da geração do produto da pesquisa é por meio da aplicação do m
 Inicialmente, a proposta é usar a metodologia GQM como ferramenta para entender os objetivos estratégicos da organização, e a partir disso, levantar os objetivos de medição e identificar possível melhorias. Assim, com os objetivos já estabelecidos, colocaremos em
 prática a medição para entender melhor alguns aspectos da organização com relação aos
 objetivos de medição definidos. Com os dados da medição em mãos consolidarmos o que foi coletado em um relatório de resultados da pesquisa.
+
 ## 5.2 Lista de Software
-	Para o desenvolvimento deste projeto utilizamos para comunicação, Whatsapp e Hangout, para o ambiente de desenvolvimento e controle do material foi utilizado principalmente Drive e Github sendo este, utilizado também para controle de entregas na matéria Medição e Análise.
+	Durante o desenvolvimento deste projeto, para comunicação, foram utilizados WhatsApp e Google Hangouts. 
+	Para o ambiente de desenvolvimento e controle do material foi utilizado principalmente Google Drive e GitHub sendo este, utilizado também para controle de entregas na matéria Medição e Análise. 
+	Para a coleta de métricas internas do produto, adotou-se as ferramentas Code Climate e Sonar.
+
 # 6. Resultados esperados
-Espera-se 
+Espera-se, ao fim do projeto, a completude das atividades propostas e o estabelecimento de parâmetros para o auxílio dos alunos de GPP/MDS dos próximos semestres, gerando material de apoio para decisões gerenciais ao longo do projeto, além de planejamento de controle de riscos e padrão de qualidade a ser seguido durante a fase de iniciação.
 # 7. Referências bibliográficas
 > ROCHA, A.R., SOUZA, G., BARCELLOS, M, 2012, Medição de Software & Controle Estatístico de Processos. PBQP Software.
 
