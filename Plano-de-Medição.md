@@ -123,7 +123,7 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 | --- | --- |
 | **Fórmula** | Com base no resultado da porcentagem de entrega de cada equipe, calculado no objetivo anterior, será contabilizado quais equipes entregaram menos de 100% **IF** ( ( **FE**** / ****BP** ) **\*** 100 ) &gt; 100% |
 | **Escala da Medição** | Racional. |
-| **Coleta** | **Responsável**: Clinton Hudson                             **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Coleta** | <p>**Responsável**: Clinton Hudson</p>**Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
 | **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 ## 3.2 Objetivo 02
