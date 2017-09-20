@@ -27,45 +27,45 @@ As disciplinas de Gestão de Produto e Portfólio e Métodos Desenvolvimento de 
 O objetivo deste documento é analisar os produtos entregues por estas duas disciplinas referentes aos anos 2015 à 2017/1 apenas no período em que foi adotada a metodologia ágil (Release 2). O método escolhido para este estudo foi o _GQM, Goal Question Metric._
 
 ## 1.2 Objetivos de Medição
-
-### 1.2.1 Analisar a produtividade das equipes
+### 1.2.1 Objetivos de produto
+### 1.2.1.1 Analisar a porcentagem da entrega do software
 
 | **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | --- | --- | --- | --- | --- | --- |
-| Projetos de GPP/MDS | Analisar | Porcentagem da entrega do software | Equipe de medição | Projetos de GPP/MDS |
+| Projetos de GPP/MDS | Entender | Porcentagem da entrega do software | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
-### 1.2.2 Analisar qualidade de entrega do software
+### 1.2.1.2 Analisar qualidade de entrega do software
 
 | **Objetivo de medição**| **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Projetos de GPP/MDS | Analisar | Qualidade do software na entrega | Equipe de medição | Projetos de GPP/MDS |
+| Projetos de GPP/MDS | Analisar | Qualidade do software na entrega | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
-### 1.2.3 Avaliar qualidade da entrega do software
-
-| **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Projetos de GPP/MDS | Analisar | Produtividade | Equipe de medição | Projetos de GPP/MDS |
-
-
-### 1.2.4 Analisar alinhamento da documentação com o código
+### 1.2.1.3 Analisar alinhamento da documentação com o código
 
 | **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Projetos de GPP/MDS | Analisar | Alinhamento entre a documentação e o código | Equipe de medição | Projetos de GPP/MDS |
+| Projetos de GPP/MDS | Entender | Alinhamento entre a documentação e o código | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
+
+### 1.2.2
+#### 1.2.2.1 Analisar a produtividade das equipes
+
+| **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Projetos de GPP/MDS | Entender | Produtividade | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
 # 2. Questões
 
 A partir dos objetivos, foram levantadas questões para guiar a análise e interpretação dos dados levantados.
 
-
-## 2.1 Questões do Objetivo 01
+## 2.1Questões de Produto
+### 2.1.1 Questões do Objetivo 01
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
-| <ol><li>Qual a média de porcentagem de requisitos funcionais entregues no final do projeto? </li><li>Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados?</li></ol> | - Modificações dos requisitos durante o processo de desenvolvimento. |
+| <ol><li>Qual a média de porcentagem de requisitos funcionais entregues no final do projeto? </li><li>Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados? </li><li>Quantas equipes entregaram menos requisitos funcionais ao final do projeto do que os estavam planejados? </li></ol> | - Modificações dos requisitos durante o processo de desenvolvimento. |
 | **Hipótese de baseline** | **Impacto das variações nas hipóteses de baseline** |
 | - Entrega de todos os requisitos especificados | - Requisitos desalinhados com o interesse do cliente |
 
