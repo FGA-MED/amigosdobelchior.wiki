@@ -101,9 +101,10 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 
 **Q01** - Qual a média de porcentagem de requisitos funcionais entregues no final do projeto?
 
-| **Métrica** | **Descrição** |
+| **Objetivo da Medição** | Analisar a porcentagem de requisitos funcionais entregues no final do projeto. |
 | :---------: | :-----------: |
-| ( **FE**** / ****BP** ) **\*** 100 | O cálculo será feito dividindo o número de funcionalidades entregues ( **FE** ) pelo Backlog do produto ( **BP** ) de cada equipe e o resultado será multiplicado por 100 para gerar a porcentagem. Após recolher a porcentagem de cada equipe será feito a média desses resultados para gerar a métrica. |
+| **Fórmula** | O cálculo será feito dividindo o número de funcionalidades entregues ( **FE** ) pelo Backlog do produto ( **BP** ) de cada equipe e o resultado será multiplicado por 100 para gerar a porcentagem. Após recolher a porcentagem de cada equipe será feito a média desses resultados para gerar a métrica.
+( **FE**** / ****BP** ) **\*** 100 |
 
 **Q02** - Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados?
 
