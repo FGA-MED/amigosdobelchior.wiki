@@ -65,9 +65,9 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
-| <ol><li>Qual a média de porcentagem de requisitos funcionais entregues no final do projeto? </li><li>Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados? </li><li>Quantas equipes entregaram menos requisitos funcionais ao final do projeto do que os estavam planejados? </li></ol> | - Modificações dos requisitos durante o processo de desenvolvimento. |
+| <ol><li>Qual a média de porcentagem de requisitos funcionais entregues no final do projeto? </li><li>Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados? </li><li>Quantas equipes entregaram menos requisitos funcionais ao final do projeto do que os estavam planejados? </li></ol> | <ul><li>Modificações dos requisitos durante o processo de desenvolvimento.</li></ul> |
 | **Hipótese de baseline** | **Impacto das variações nas hipóteses de baseline** |
-| - Entrega de todos os requisitos especificados | - Requisitos desalinhados com o interesse do cliente |
+| - Entrega de todos os requisitos especificados | <ul><li>Requisitos desalinhados com o interesse do cliente</li></ul> |
 
 
 ## 2.1.2 Questões do Objetivo 02
