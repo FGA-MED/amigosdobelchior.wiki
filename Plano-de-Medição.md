@@ -110,9 +110,21 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 
 **Q02** - Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-| **IF** ( ( **FE**** / ****BP** ) **\*** 100 ) &gt; 100% | Com base no resultado da porcentagem de entrega de cada equipe, calculado no objetivo anterior, será contabilizado quais equipes entregaram mais de 100% |
+| **Objetivo da Medição** | Analisar quantas equipes entregaram mais requisitos ao final do projeto dos que estavam planejados. |
+| --- | --- |
+| **Fórmula** | Com base no resultado da porcentagem de entrega de cada equipe, calculado no objetivo anterior, será contabilizado quais equipes entregaram mais de 100% **IF** ( ( **FE**** / ****BP** ) **\*** 100 ) &gt; 100% |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Clinton Hudson **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
+
+**Q03** - Quantas equipes entregaram mais requisitos ao final do projeto que estavam planejados?
+
+| **Objetivo da Medição** | Analisar quantas equipes entregaram menos requisitos ao final do projeto dos que estavam planejados. |
+| --- | --- |
+| **Fórmula** | Com base no resultado da porcentagem de entrega de cada equipe, calculado no objetivo anterior, será contabilizado quais equipes entregaram menos de 100% **IF** ( ( **FE**** / ****BP** ) **\*** 100 ) &gt; 100% |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Clinton Hudson **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 ## 3.2 Objetivo 02
 
