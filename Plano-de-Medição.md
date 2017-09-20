@@ -39,7 +39,6 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 
 | **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | --- | --- | --- | --- | --- |
-| :---: | :---: | :---: | :---: | :---: | :---: |
 | Projetos de GPP/MDS | Analisar | Qualidade do software na entrega | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
@@ -47,14 +46,13 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 
 | **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | --- | --- | --- | --- | --- |
-| :---: | :---: | :---: | :---: | :---: | :---: |
 | Projetos de GPP/MDS | Entender | Alinhamento entre a documentação e o código | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 ### 1.2.2
 #### 1.2.2.1 Analisar a produtividade das equipes
 
-| **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| --- | --- | --- | --- | --- |
 | Projetos de GPP/MDS | Entender | Produtividade | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
@@ -72,24 +70,24 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 | - Entrega de todos os requisitos especificados | - Requisitos desalinhados com o interesse do cliente |
 
 
-## 2.2 Questões do Objetivo 02
+## 2.1.2 Questões do Objetivo 02
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
-| <ol><li>Qual a média percentual de cobertura de testes por semestre?</li><li>Qual a média percentual de complexidade ciclomática?</li><li>Quantos projetos mediram a complexidade ciclomática?</li></ol> | <ul><li>Ferramentas utilizadas</li><li>Conhecimento da linguagem adotada</li><li>Falta de conhecimento das equipes durante o desenvolvimento do projeto</li></ul> |
+| <ol><li>Qual a média percentual de cobertura de testes por semestre?</li><liQuantos projetos implementaram integração contínua? </li></ol> | <ul><li>Ferramentas utilizadas</li><li>Conhecimento da linguagem adotada</li><li>Falta de conhecimento das equipes durante o desenvolvimento do projeto</li></ul> |
 | **Hipótese de baseline** | **Impacto das variações nas hipóteses de baseline** |
-| <ul><li>Cobertura de teste acima de 90%</li><li>Todos os projetos coletem métricas de código</li></ul> | <ul><li>Resultados falso-positivo</li><li>Ferramenta mal configurada ou com funcionalidades insuficientes</li></ul> |
+| <ul><li>Cobertura de teste acima de 90%</li><li>Todos os projetos implementaram integração contínua</li></ul> | <ul><li>Resultados falso-positivo</li><li>Ferramenta mal configurada ou com funcionalidades insuficientes</li></ul> |
 
-## 2.3 Questões do Objetivo 03
+## 2.1.3 Questões do Objetivo 03
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
-| <ol><li>Qual a média de pontos entregues por sprint?</li><li>Qual o velocity médio das equipes?</li><li>Quais são as sprints em que as equipes possuem maior e menor produtividade?</li><li>Qual a média de pontos levantados na R2?</li><li>Qual a média de histórias de usuário levantadas por projeto?</li></ol> | <ul><li>Desempenho individual de cada membro da equipe</li><li>Nível de conhecimento desbalanceado entre a equipe</li><li>Relação dos membros da equipe</li><li>Histórias mal detalhadas</li><li>Ambiente de desenvolvimento mal configurado</li></ul> |
+| <ol><li>Qual a porcentagem de projetos que atualizaram a documentação após a primeira entrega?</li><li>Qual a constância de atualização da documentação?</li><li>O quanto da arquitetura do software segue a descrição presente na documentação?</li></ol> | <ul><li>Cronograma mal estipulado</li><li>Curto prazo de entrega</li><li>Desinteresse quanto a relevância dos detalhes por parte dos membros da equipe</li></ul> |
 | **Hipótese de baseline** | **Impacto das variações nas hipóteses de baseline** |
-| <ul><li>Entrega de todas as histórias planejadas</li><li>Evolução do velocity ao passar das Sprints</li><li>Constância na entrega</li></ul> | <ul><li>Evasão de membros durante a execução projeto</li><li>Desmotivação da equipe</li><li>Caso o desempenho individual for baixo, a possibilidade de atraso na entrega
-</li></ul>
+| <ul><li>Que a documentação esteja refletida no código</li><li>Que qualquer alteração no código seja documentado</li></ul> | <ul><li>Não conhecer a relevância da documentação do software</li></ul>
 
-## 2.4 Questões do Objetivo 04
+## 2.2 Questões de Pessoal
+### 2.2.1 Questões do Objetivo 04
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
