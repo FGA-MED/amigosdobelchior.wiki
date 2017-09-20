@@ -30,21 +30,23 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 ### 1.2.1 Objetivos de produto
 ### 1.2.1.1 Analisar a porcentagem da entrega do software
 
-| **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
-| --- | --- | --- | --- | --- | --- |
+| **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| --- | --- | --- | --- | --- |
 | Projetos de GPP/MDS | Entender | Porcentagem da entrega do software | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
 ### 1.2.1.2 Analisar qualidade de entrega do software
 
-| **Objetivo de medição**| **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| --- | --- | --- | --- | --- |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Projetos de GPP/MDS | Analisar | Qualidade do software na entrega | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
 ### 1.2.1.3 Analisar alinhamento da documentação com o código
 
-| **Objetivo de medição** | **Objeto da medição** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
+| --- | --- | --- | --- | --- |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Projetos de GPP/MDS | Entender | Alinhamento entre a documentação e o código | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
