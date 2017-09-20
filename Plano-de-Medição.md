@@ -60,7 +60,7 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 
 A partir dos objetivos, foram levantadas questões para guiar a análise e interpretação dos dados levantados.
 
-## 2.1Questões de Produto
+## 2.1 Questões de Produto
 ### 2.1.1 Questões do Objetivo 01
 
 | **Foco da qualidade** | **Fatores de variação** |
@@ -91,9 +91,9 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 
 | **Foco da qualidade** | **Fatores de variação** |
 | :---: | :---: |
-| <ol><li>Qual a porcentagem de projetos que atualizaram a documentação após a primeira entrega?</li><li>Qual a constância de atualização da documentação?</li><li>O quanto da arquitetura do software segue a descrição presente na documentação?</li></ol> | <ul><li>Cronograma mal estipulado</li><li>Curto prazo de entrega</li><li>Desinteresse quanto a relevância dos detalhes por parte dos membros da equipe</li></ul> |
+| <ol><li>Qual a média de pontos entregues por sprint?</li><li>Qual o velocity final médio das equipes?</li><li>Qual a média de pontos levantados na R2?</li><li>Qual a média de histórias de usuário levantadas por projeto?</li><li>Quais são as sprints em que as equipes possuem maior e menor produtividade?</li></ol> | <ul><li>Desempenho individual de cada membro da equipe</li><li>Nível de conhecimento desbalanceado entre a equipe</li><li>Relação dos membros da equipe</li><li>Histórias mal detalhadas</li><li>Ambiente de desenvolvimento mal configurado</li></ul> |
 | **Hipótese de baseline** | **Impacto das variações nas hipóteses de baseline** |
-| <ul><li>Que a documentação esteja refletida no código</li><li>Que qualquer alteração no código seja documentado.</li></ul> | <ul><li>Não conhecer a relevância da documentação do software</li></ul> |
+| <ul><li>Entrega de todas as histórias planejadas</li><li>Evolução do velocity ao passar das Sprints</li><li>Constância na entrega</li></ul> | <ul><li>Evasão de membros durante a execução projeto</li><li>Desmotivação da equipe</li><li>Caso o desempenho individual for baixo, a possibilidade de atraso na entrega</li></ul> |
 
 # 3. Métricas
 
