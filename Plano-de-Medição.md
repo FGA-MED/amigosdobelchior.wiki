@@ -123,16 +123,20 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 | --- | --- |
 | **Fórmula** | Com base no resultado da porcentagem de entrega de cada equipe, calculado no objetivo anterior, será contabilizado quais equipes entregaram menos de 100% **IF** ( ( **FE**** / ****BP** ) **\*** 100 ) &gt; 100% |
 | **Escala da Medição** | Racional. |
-| **Coleta** | **Responsável**: Clinton Hudson **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Coleta** | **Responsável**: Clinton Hudson 
+**Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
 | **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 ## 3.2 Objetivo 02
 
 **Q01** - Qual a média percentual de cobertura de testes por semestre?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-| CT1+CT2+...+CTNN | Será feito a média da porcentagem da cobertura de teste( **CT** ) coletada em cada projeto |
+| **Objetivo da Medição** |  |
+| --- | --- |
+| **Fórmula** |  |
+| **Escala da Medição** |  |
+| **Coleta** | **Responsável**:  **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q02** - Qual a média percentual de complexidade ciclomática?
 
