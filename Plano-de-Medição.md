@@ -39,7 +39,7 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 
 | **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
 | --- | --- | --- | --- | --- |
-| Projetos de GPP/MDS | Analisar | Qualidade do software na entrega | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
+| Projetos de GPP/MDS | Entender | Qualidade do software na entrega | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
 
 ### 1.2.1.3 Analisar alinhamento da documentação com o código
@@ -48,7 +48,7 @@ O objetivo deste documento é analisar os produtos entregues por estas duas disc
 | --- | --- | --- | --- | --- |
 | Projetos de GPP/MDS | Entender | Alinhamento entre a documentação e o código | Equipe de medição | Projetos de Software desenvolvidos em GPP/MDS |
 
-### 1.2.2
+### 1.2.2 Objetivo de pessoa
 #### 1.2.2.1 Analisar a produtividade das equipes
 
 | **Analisar** | **Propósito de medição** | **Com respeito a** | **Ponto de vista** | **Contexto** |
@@ -130,73 +130,94 @@ A partir dos objetivos, foram levantadas questões para guiar a análise e inter
 
 **Q01** - Qual a média percentual de cobertura de testes por semestre?
 
-| **Objetivo da Medição** |  |
+| **Objetivo da Medição** | Analisar a média percentual de cobertura de testes por semestre |
 | --- | --- |
-| **Fórmula** |  |
-| **Escala da Medição** |  |
-| **Coleta** | **Responsável**:  **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
-| **Análise** | **Responsável**: Matheus Batista. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
+| **Fórmula** | Será feito a média da porcentagem da cobertura de teste(CT) coletada em cada projeto. **(CT1+CT2+...+CTN)/N** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: André **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS ou clonar o repositório do projeto, rodar a ferramenta e registrar o resultado no documento de registro. |
+| **Análise** | **Responsável**: Emanoel Belchior. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
-**Q02** - Qual a média percentual de complexidade ciclomática?
+**Q02** - Quantos projetos implementaram integração contínua?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
-
-**Q03** - Quantos projetos mediram a complexidade ciclomática?
-
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar quantos projetos implementaram integração contínua. |
+| --- | --- |
+| **Fórmula** | Contagem de projetos que implementaram Integração contínua. **1..N** |
+| **Escala da Medição** | Absoluta. |
+| **Coleta** | **Responsável**: André **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Emanoel Belchior. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 ## 3.3 Objetivo 03
 
 **Q01** - Qual a média de pontos entregues por sprint?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar a média de pontos entregues por sprint. |
+| --- | --- |
+| **Fórmula** | A soma de pontos entregues(PE) de cada sprint sobre o número total de iterações(i). **(PE1+PE2+...+PEn)/i** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Icaro **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Lucas Midley. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q02** - Qual o velocity médio das equipes?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar o velocity final médio das equipes. |
+| --- | --- |
+| **Fórmula** | Média aritmética do velocity final de cada equipe (Vf).  **(Vf1+Vf2+...+Vfn)/n** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Icaro **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Lucas Midley. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q03** - Qual a média de pontos levantados na R2?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar a média de pontos levantados na R2. |
+| --- | --- |
+| **Fórmula** | Média aritmética do número total de pontos planejados de cada equipe(Pt). **(Pt1+Pt2+...+Ptn)/n** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Emanoel **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Clinton. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q04** - Qual a média de histórias de usuário levantadas por projeto?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar a média de pontos levantados na R2. |
+| --- | --- |
+| **Fórmula** | Média aritmética do número total de histórias de usuário planejadas por cada equipe(Ht). **(Ht1+Ht2+...+Htn)/n** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Emanoel **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Clinton. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q05** - Quais são as sprints em que as equipes possuem maior e menor produtividade?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar quais são as sprints em que as equipes possuem maior e menor produtividade. |
+| --- | --- |
+| **Fórmula** | Média percentual de entrega de cada grupo(Eg) por Sprint(Sp). Após o cálculo de todas as Sprints será observado qual teve a maior e menor porcentagem de entrega. **(Spn = Eg1+...+Egn)/n** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: André **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Icaro. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 ## 3.4 Objetivo 04
 
 **Q1** - Qual a porcentagem de projetos que atualizaram a documentação após a primeira entrega?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar qual a porcentagem de projetos que atualizaram a documentação após a primeira entrega. |
+| --- | --- |
+| **Fórmula** | Verificar se a última data de revisão(DR) do documento é após a data da Primeira entrega(PE). **DR > PE** |
+| **Escala da Medição** | Absoluta. |
+| **Coleta** | **Responsável**: André **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Icaro. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q2** - Qual a constância de atualização da documentação?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar constância de atualização da documentação. |
+| --- | --- |
+| **Fórmula** | Calcular a média de revisões dos documentos da Primeira entrega de cada equipe(MR). Fazer a média da MR de todos os projetos(MF). **(MF = MR1+...+MRn)/n** |
+| **Escala da Medição** | Racional. |
+| **Coleta** | **Responsável**: Lucas **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Matheus. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
 
 **Q3** - O quanto da arquitetura do software segue a descrição presente na documentação?
 
-| **Métrica** | **Descrição** |
-| :---------: | :-----------: |
-|   |   |
+| **Objetivo da Medição** | Analisar o quanto da arquitetura do software segue a descrição presente na documentação. |
+| --- | --- |
+| **Fórmula** | Comparação da arquitetura descrita na documentação com a implementada no código. Sendo classificado em Dentro do especificado caso o projeto siga arquitetura descrita ou Fora do especificado caso contrário. **Dentro do Especificado/Fora do Especificado** |
+| **Escala da Medição** | Nominal. |
+| **Coleta** | **Responsável**: André **Procedimentos**: Coletar via documentação dos grupos na Wiki do repositório no GitHub da disciplina de GPP/MDS. |
+| **Análise** | **Responsável**: Icaro. **Procedimentos**: Analisar os dados com base no indicador e estabelecer baseline. |
